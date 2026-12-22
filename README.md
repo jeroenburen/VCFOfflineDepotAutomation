@@ -122,3 +122,7 @@ Edit `/etc/vcf-depot-sync.conf`. Changes apply from the next run.
 ## Reference
 
 - [VCF Download Tool general options (Broadcom)](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/lifecycle-management/binary-management-for-vmware-cloud-foundation/what-is-the-vcf-download-tool-/vcf-download-tool-general-options.html)
+
+## License
+
+[MIT](LICENSE). This covers the files in this repository, not the VCF Download Tool or the VCF binaries, which fall under Broadcom's own terms.
